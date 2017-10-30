@@ -29,8 +29,8 @@ They are used to aggregate statistic
 Paths preffered to be written in double quotes, shoul be legal path to file according to UNC. Number of threads should be integer positive.
 # Output data
 Output data is presented by a file with filtered records. Agregated statistic - is a count of records grouped by grouping input parameters. It is printed in console in format: `[<Name>] <Date in increments of time unit> <count of records>`
-`Grouping:`
-`name    year    count of records`  
+`Grouping:`  
+`name    year    count of records`    
 `John    2001    12`  
 `John    2000    12`  
 `John    2002    34208`  
