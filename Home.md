@@ -42,6 +42,9 @@ Output data is presented by a file with filtered records. Agregated statistic - 
 `Ann     2002    34208`  
 
 # How to use
+! in order to launch application you need JRE 1.8 to be installed on machine.
+To launch application you need to execute jar file.
+For example via cmd: java -jar loganalyzer-1.0.jar
 When application is started you may type `-h` to see help about parameters. If you type string with corret parameters you will se result on console and filtered log in output file.  
 Example of correct input:  
 -pathI "C://Users//DDD//IdeaProjects//LogAnalysator//logs" -usr Ann -pat Error(.)*  -grtime year -thrN 5 -pathO "C://Users/DDD/IdeaProjects/LogAnalysator/outbound.log"
